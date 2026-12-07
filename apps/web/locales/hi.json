@@ -1,0 +1,51 @@
+{
+    "nav": {
+        "home": "होम",
+        "about": "हमारे बारे में",
+        "products": "उत्पाद",
+        "allProducts": "सभी उत्पाद देखें",
+        "brochure": "विवरणिका",
+        "contact": "संपर्क करें"
+    },
+    "home": {
+        "welcome": "स्वागत है",
+        "title": "Askaar Crop Care",
+        "subtitle": "प्रीमियम कृषि समाधानों के साथ किसानों को सशक्त बनाना",
+        "explore": "उत्पाद देखें",
+        "contactBtn": "संपर्क करें",
+        "testimonials": "किसान क्या कहते हैं",
+        "testimonialsSub": "देश भर के हजारों किसानों का भरोसा।"
+    },
+    "about": {
+        "title": "Askaar Crop Care के बारे में",
+        "mission": "भारत में, किसान पारंपरिक रूप से रासायनिक कीटनाशकों पर बहुत अधिक निर्भर रहे हैं...",
+        "bioProtection": "एकीकृत जैव-संरक्षण",
+        "innovative": "नवीन प्रथाएं",
+        "empowerment": "किसान सशक्तिकरण",
+        "solutions": "हमारे जैव तकनीकी समाधान"
+    },
+    "contact": {
+        "title": "संपर्क करें",
+        "name": "नाम",
+        "phone": "फ़ोन नंबर",
+        "location": "स्थान",
+        "message": "संदेश",
+        "submit": "पूछताछ भेजें"
+    },
+    "products": {
+        "title": "उत्पाद",
+        "filter": "श्रेणी के अनुसार फ़िल्टर करें",
+        "noProducts": "कोई उत्पाद नहीं मिला",
+        "viewAll": "सभी उत्पाद देखें",
+        "categoriesTitle": "श्रेणियाँ",
+        "clear": "साफ़ करें"
+    },
+    "categories": {
+        "growth-promoters": "विकास प्रमोटर",
+        "bio-pesticides": "जैव कीटनाशक",
+        "bio-fertilizers": "जैव उर्वरक",
+        "fungicides": "फफूंदनाशक",
+        "micronutrients": "सूक्ष्म पोषक तत्व",
+        "all": "सभी उत्पाद"
+    }
+}

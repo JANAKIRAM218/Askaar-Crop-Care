@@ -1,0 +1,85 @@
+openapi: 3.0.0
+info:
+  title: Askaar Crop Care API
+  version: 1.0.0
+  description: API for Askaar Crop Care website and admin panel.
+servers:
+  - url: http://localhost:4000/api/v1
+    description: Local Development Server
+paths:
+  /admin/login:
+    post:
+      summary: Admin Login
+      tags: [Auth]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                password:
+                  type: string
+      responses:
+        200:
+          description: Successful login
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  accessToken:
+                    type: string
+                  refreshToken:
+                    type: string
+  /products:
+    get:
+      summary: Get all products
+      tags: [Products]
+      parameters:
+        - in: query
+          name: page
+          schema:
+            type: integer
+        - in: query
+          name: limit
+          schema:
+            type: integer
+      responses:
+        200:
+          description: List of products
+  /dealer-inquiries:
+    post:
+      summary: Submit a dealer inquiry
+      tags: [Inquiries]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, businessName, phone, state, district, message]
+              properties:
+                name:
+                  type: string
+                businessName:
+                  type: string
+                phone:
+                  type: string
+                email:
+                  type: string
+                state:
+                  type: string
+                district:
+                  type: string
+                dealerType:
+                  type: string
+                turnover:
+                  type: string
+                message:
+                  type: string
+      responses:
+        201:
+          description: Inquiry created

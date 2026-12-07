@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://askaarcropcare.in
+
+# Sitemaps
+Sitemap: https://askaarcropcare.in/sitemap.xml

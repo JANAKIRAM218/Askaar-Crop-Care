@@ -1,0 +1,55 @@
+{
+    "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "products": "Products",
+        "allProducts": "View All Products",
+        "brochure": "Brochure",
+        "testimonials": "Testimonials",
+        "successStories": "Success Stories",
+        "dealerReviews": "Dealer Reviews",
+        "fieldReports": "Field Reports",
+        "contact": "Contact"
+    },
+    "home": {
+        "welcome": "Welcome to",
+        "title": "Askaar Crop Care",
+        "subtitle": "Empowering Farmers with Premium Agricultural Solutions",
+        "explore": "Explore Products",
+        "contactBtn": "Contact Us",
+        "testimonials": "What Farmers Say",
+        "testimonialsSub": "Trusted by thousands of farmers across the country."
+    },
+    "about": {
+        "title": "About Askaar Crop Care",
+        "mission": "In India, farmers have traditionally relied heavily on chemical pesticides...",
+        "bioProtection": "Integrated Bio-Protection",
+        "innovative": "Innovative Practices",
+        "empowerment": "Farmer Empowerment",
+        "solutions": "Our Biotechnical Solutions"
+    },
+    "contact": {
+        "title": "Contact Us",
+        "name": "Name",
+        "phone": "Phone Number",
+        "location": "Location",
+        "message": "Message",
+        "submit": "Send Inquiry"
+    },
+    "products": {
+        "title": "Products",
+        "filter": "Filter by Category",
+        "noProducts": "No products found",
+        "viewAll": "View All Products",
+        "categoriesTitle": "Categories",
+        "clear": "Clear"
+    },
+    "categories": {
+        "growth-promoters": "Growth Promoters",
+        "bio-pesticides": "Bio-Pesticides",
+        "bio-fertilizers": "Bio-Fertilizers",
+        "fungicides": "Fungicides",
+        "micronutrients": "Micronutrients",
+        "all": "All Products"
+    }
+}

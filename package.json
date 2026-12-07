@@ -1,0 +1,38 @@
+{
+    "name": "askaar-website",
+    "private": true,
+    "workspaces": [
+        "apps/*",
+        "api"
+    ],
+    "scripts": {
+        "dev:web": "cd apps/web && npm run dev",
+        "dev:admin": "cd apps/admin && npm run dev",
+        "dev:api": "cd api && npm run dev",
+        "dev": "concurrently \"npm run dev:web\" \"npm run dev:api\" \"npm run dev:admin\"",
+        "build": "npm run build --workspaces",
+        "start": "cd api && npm run start",
+        "seed": "ts-node -O \"{\\\"module\\\":\\\"commonjs\\\"}\" scripts/seed.ts",
+        "test": "npm run test --workspaces",
+        "lint": "npm run lint --workspaces"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2",
+        "eslint": "^8.56.0",
+        "prettier": "^3.2.4",
+        "ts-node": "^10.9.2",
+        "turbo": "^1.11.3",
+        "typescript": "^5.3.3"
+    },
+    "engines": {
+        "node": ">=20.0.0"
+    },
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "dotenv": "^17.2.3",
+        "mongoose": "^9.0.1",
+        "next-cloudinary": "^6.17.5",
+        "openai": "^6.10.0",
+        "pdf-parse": "^1.1.1"
+    }
+}
