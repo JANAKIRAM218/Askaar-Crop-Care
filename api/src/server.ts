@@ -13,6 +13,8 @@ const app = express();
 
 app.use(cors({
     origin: [
+        'https://askaar-crop-care.vercel.app',
+        'https://askaar-crop-care-admin-peach.vercel.app',
         'https://askaar-crop-care-web.vercel.app',
         'https://askaar-crop-care-admin.vercel.app',
         'https://askaarcropcare.in',
